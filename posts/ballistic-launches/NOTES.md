@@ -26,7 +26,7 @@
 - リポジトリ骨組み（CLAUDE.md、/index.html、README、LICENSE-content、.gitignore）。
 - `fetch.py`：記事リスト＋発売日 → ±180日の日次ページビュー（タイトル存在／リダイレクト確認、旧タイトル合算、キャッシュ、429リトライ）。テスト12本。
 - `diagnose.py`：候補ごとの peak 位置・半減期・記事出現日などのチェック。
-- 候補 59 本（core 49 / contrast 10）を `articles_candidates.csv` に。Spider-Man 2本が改名済みと判明。
+- 候補 59 本（core 49 / contrast 10、旧タイトル2つ含め61タイトル）を `articles_candidates.csv` に。Spider-Man 2本が改名済みと判明。
 - 候補 61 タイトル取得済み → `data/candidate_report.csv`。所見：
   - core の大半は 7日平均ピークが t=+2〜+6、半減期 5〜8日。「弾道」の形はかなり綺麗。
   - **The Game Awards が第2の推力**：Alan Wake 2（日次ピーク t=42）、Astro Bot（t=98、発売時より大きい）。

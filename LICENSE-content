@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Hiros
+
+Unless otherwise noted, the written content of this repository — article text,
+figures, diagrams, and the precomputed data files that accompany them
+(everything under posts/ that is not source code) — is licensed under the
+Creative Commons Attribution 4.0 International License.
+
+To view the full legal code, visit:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Human-readable summary:
+https://creativecommons.org/licenses/by/4.0/
+
+Source code (*.py, *.js, *.ipynb code cells, and similar) is licensed separately
+under the MIT License; see LICENSE.
+
+Third-party data (e.g. Wikimedia pageview statistics) remains subject to its
+original terms; see each post's README/NOTES for attribution.

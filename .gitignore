@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# wind-tunnel
+node_modules/
+posts/*/data/raw/

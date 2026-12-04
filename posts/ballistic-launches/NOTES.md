@@ -26,12 +26,12 @@
 - リポジトリ骨組み（CLAUDE.md、/index.html、README、LICENSE-content、.gitignore）。
 - `fetch.py`：記事リスト＋発売日 → ±180日の日次ページビュー（タイトル存在／リダイレクト確認、旧タイトル合算、キャッシュ、429リトライ）。テスト12本。
 - `diagnose.py`：候補ごとの peak 位置・半減期・記事出現日などのチェック。
-- 候補 59 本（core 49 / contrast 10、旧タイトル2つ含め61タイトル）を `articles_candidates.csv` に。Spider-Man 2本が改名済みと判明。
+- 候補 59 本（当初 core 49 / contrast 10、旧タイトル2つ含め61タイトル）を `articles_candidates.csv` に。Spider-Man 2本が改名済みと判明。
 - 候補 61 タイトル取得済み → `data/candidate_report.csv`。所見：
   - core の大半は 7日平均ピークが t=+2〜+6、半減期 5〜8日。「弾道」の形はかなり綺麗。
   - **The Game Awards が第2の推力**：Alan Wake 2（日次ピーク t=42）、Astro Bot（t=98、発売時より大きい）。
     秋発売の作品は +180 日窓に TGA（12月上旬）が入る → 仮説の反例としてむしろ本文で使える。
-  - Helldivers 2 はピーク t=15（口コミ型）→ contrast に移すのが妥当。
+  - Helldivers 2 はピーク t=15（口コミ型）→ 12/4 に contrast へ移動済み。
   - 記事の出現が遅い（late_art）：Mario Kart World(-64), Split Fiction(-83), DK Bananza(-106), Mario Wonder(-121),
     Dragon's Dogma 2(-106相当), Astro Bot(-85相当), Alan Wake 2(-1) → 発表が直前 or 旧タイトルに記事があった可能性。
     Alan Wake 2 / Astro Bot / Dragon's Dogma 2 は旧タイトル（aliases）を要確認（MediaWiki API が 429 で未確認）。
@@ -39,3 +39,11 @@
 
 **明日の最初の一手**
 - 確定した `articles.csv` で `python fetch.py && python diagnose.py` を回し、flags（peak_off / late_art）が付いた記事を個別に判断する。
+
+## 2026-12-04
+
+**今日の到達点**
+- Helldivers 2 を core → contrast に移動（候補は core 48 / contrast 11）。`data/candidate_report.csv` を再生成。
+
+**明日の最初の一手**
+- 残りの要判断（Alan Wake 2 / Astro Bot / Dragon's Dogma 2 の旧タイトル確認、早期アクセス日の扱い）を決めて `articles.csv` を確定し、ベースライン（N=1,3 で ETS をどう当てるか）の定義を決める。
